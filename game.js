@@ -1068,7 +1068,7 @@
     ctx.textBaseline = "top";
     text("SEUNGJUN", W / 2, 12, "#FEE761", FONT_L, "center");
     text("QUEST", W / 2, 36, "#FEE761", FONT_L, "center");
-    text("안드로이드 개발자 10년의 모험", W / 2, 66, "#FFFFFF", FONT, "center");
+    text("소프트웨어 엔지니어 10년의 모험", W / 2, 66, "#FFFFFF", FONT, "center");
     text("← → 이동   Z/↑/스페이스 점프   X 공격", W / 2, 84, "#C0CBDC", FONT, "center");
     text("몬스터는 베거나 밟아서 처치   ESC 닫기", W / 2, 97, "#8B9BB4", FONT, "center");
     text(muted ? "소리 꺼짐   M 으로 켜기" : "소리 켜짐   M 으로 끄기", W / 2, 110, muted ? "#8B9BB4" : "#3DDC84", FONT, "center");
@@ -1103,7 +1103,7 @@
     box(14, 42, W - 28, 100);
     const rows = [
       ["NAME", "이승준", "#FFFFFF"],
-      ["CLASS", "Android Engineer", "#3DDC84"],
+      ["CLASS", "Software Engineer", "#3DDC84"],
       ["LV", "10 (2016 → NOW)", "#FFFFFF"],
       ["ULT", "Claude Code 멀티에이전트", "#C59BFF"],
       ["SCORE", String(state.score).padStart(6, "0"), "#FEE761"],
